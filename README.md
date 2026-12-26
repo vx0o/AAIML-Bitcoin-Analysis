@@ -25,5 +25,4 @@ Second-year Applied AI and Machine Learning coursework at the University of Port
 ## Dataset
 Historical Bitcoin data sourced from Coin Metrics.
 
-## Notebook
-[View the analysis](bitcoin_analysis.ipynb)
+
